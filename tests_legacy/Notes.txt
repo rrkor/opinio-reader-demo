@@ -1,0 +1,1 @@
+This folder intentionally resembles tests without matching its name.
